@@ -1,0 +1,19 @@
+# Ignore environment
+myenv/
+
+# Ignore dataset (large file)
+smart_medical_dataset.csv
+
+# Ignore unnecessary documents
+abstract final.pdf
+abstract.docx
+first page.pdf
+RANJANI ROUGH COPY.pdf
+REVIEW SHEET.docx
+REVIEW SHEET-PDF.pdf
+Major project report.docx
+PersoMed AI – Explainable & Bias-Aware Personalized Medicine.pptx
+
+# Ignore system/cache files
+__pycache__/
+*.pyc
